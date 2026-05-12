@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b6f6b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Vietnam Trip" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Vietnam Trip</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="assets/vietnam-hero.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <img class="hero-image" src="assets/vietnam-hero.png" alt="" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">May 11-27</p>
+          <h1>Vietnam Trip</h1>
+          <p class="hero-copy">A pocket guide for every day, every show, every snack break.</p>
+          <div class="hero-stats">
+            <span>17 days</span>
+            <span>4 bases</span>
+            <span>Family mode</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="today-panel" aria-labelledby="today-title">
+          <div>
+            <p class="section-kicker">Right now</p>
+            <h2 id="today-title">Today</h2>
+          </div>
+          <button class="ghost-button" id="todayButton" type="button">Jump</button>
+        </section>
+
+        <section class="controls" aria-label="Trip controls">
+          <label class="search-wrap">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="cafe, sunset, market..." autocomplete="off" />
+          </label>
+          <div class="segments" role="tablist" aria-label="View mode">
+            <button class="segment active" type="button" data-filter="all">All</button>
+            <button class="segment" type="button" data-filter="must">Must</button>
+            <button class="segment" type="button" data-filter="easy">Easy</button>
+            <button class="segment" type="button" data-filter="food">Food</button>
+          </div>
+        </section>
+
+        <section class="quick-tools" aria-label="Quick trip tools">
+          <button class="tool-button" id="packedButton" type="button">
+            <span class="tool-icon">✓</span>
+            <span>Packing</span>
+          </button>
+          <button class="tool-button" id="cutsButton" type="button">
+            <span class="tool-icon">↯</span>
+            <span>Tired cuts</span>
+          </button>
+          <button class="tool-button" id="shotsButton" type="button">
+            <span class="tool-icon">◎</span>
+            <span>Photo hits</span>
+          </button>
+          <button class="tool-button" id="shareButton" type="button">
+            <span class="tool-icon">↗</span>
+            <span>Share</span>
+          </button>
+        </section>
+
+        <section class="cards" id="cards" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <dialog id="detailDialog">
+      <div class="dialog-head">
+        <div>
+          <p id="dialogDate" class="section-kicker"></p>
+          <h2 id="dialogTitle"></h2>
+        </div>
+        <button class="icon-button" id="closeDialog" type="button" aria-label="Close">×</button>
+      </div>
+      <div id="dialogBody"></div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>

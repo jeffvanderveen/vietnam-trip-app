@@ -1,0 +1,15 @@
+{
+  "name": "Vietnam Trip",
+  "short_name": "Vietnam",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf2",
+  "theme_color": "#0b6f6b",
+  "icons": [
+    {
+      "src": "assets/vietnam-hero.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
